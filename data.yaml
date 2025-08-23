@@ -1,0 +1,7 @@
+# Đường dẫn đến các thư mục ảnh
+train: ./yolo_dataset/images/train
+val: ./yolo_dataset/images/val
+
+# Số lượng lớp (nc) và tên các lớp (names)
+nc: 7
+names: ['Car', 'Motorbike', 'Person', 'Truck', 'ACCIDENT', 'Bus', 'Fire'] 

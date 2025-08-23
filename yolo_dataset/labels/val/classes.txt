@@ -1,0 +1,7 @@
+Car
+Motorbike
+Person
+Truck
+ACCIDENT
+Bus
+Fire
